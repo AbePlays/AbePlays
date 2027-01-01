@@ -5,7 +5,7 @@
 
 - 🔭 I’m currently working on my Portfolio
 - 🌱 I’m currently learning Golang
-- 🥅 2026 Goals: Learn System Design
+- 🥅 2027 Goals: Learn System Design
 - ⚡ Fun fact: I love football and love reading computer sciency things!
 
 ### Connect with me:
